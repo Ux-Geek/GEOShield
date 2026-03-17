@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", "SF Pro Rounded", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", "Geist", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-yellow: #FFE035;
+  --color-brand-yellow-soft: #FFF17A;
+  --color-brand-yellow-deep: #E0C200;
+  --color-black: #040404;
+  --color-charcoal: #111111;
+  --color-graphite: #1A1A1A;
+  --color-line-gray: #2C2C2C;
+  --color-off-white: #F5F1E8;
+  --color-muted-text: #A1A1A1;
+  --color-success-tint: #B8FF65;
+  --color-info-tint: #8ED8FF;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-off-white font-body selection:bg-brand-yellow selection:text-black;
+  }
+}
+
+@layer utilities {
+  .dashboard-surface {
+    @apply bg-[#0D0D0D] border border-[#232323] shadow-2xl;
+  }
+  
+  .dashboard-panel {
+    @apply bg-[#141414] border border-[#232323];
+  }
+
+  .text-h1 {
+    @apply text-[44px] leading-[0.98] font-bold tracking-[-0.04em];
+  }
+
+  .text-h2 {
+    @apply text-[32px] leading-[1.02] font-semibold tracking-[-0.03em];
+  }
+
+  .text-h3 {
+    @apply text-[22px] leading-[1.08] font-semibold tracking-[-0.02em];
+  }
+}
+
+/* Custom font imports if needed - using Inter as base for Geist feel */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
